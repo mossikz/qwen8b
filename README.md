@@ -86,11 +86,11 @@ print("content:", content)
 For deployment, you can use `sglang>=0.4.6.post1` or `vllm>=0.8.4` or  to create an OpenAI-compatible API endpoint:
 - SGLang:
     ```shell
-    python -m sglang.launch_server --model-path Qwen/Qwen3-32B --reasoning-parser qwen3
+    python -m sglang.launch_server --model-path Qwen/Qwen3-8B --reasoning-parser qwen3
     ```
 - vLLM:
     ```shell
-    vllm serve Qwen/Qwen3-32B --enable-reasoning --reasoning-parser deepseek_r1
+    vllm serve Qwen/Qwen3-8B --enable-reasoning --reasoning-parser deepseek_r1
     ```
 
 For local use, applications such as llama.cpp, Ollama, LMStudio, and MLX-LM have also supported Qwen3.
