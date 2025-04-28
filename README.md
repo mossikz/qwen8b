@@ -83,15 +83,19 @@ print("thinking content:", thinking_content)
 print("content:", content)
 ```
 
-For deployment, you can use `vllm>=0.8.5` or `sglang>=0.4.5.post2` to create an OpenAI-compatible API endpoint:
-- vLLM:
-    ```shell
-    vllm serve Qwen/Qwen3-8B --enable-reasoning --reasoning-parser deepseek_r1
-    ```
+For deployment, you can use `sglang>=0.4.6.post1` or `vllm>=0.8.4` or  to create an OpenAI-compatible API endpoint:
 - SGLang:
     ```shell
-    python -m sglang.launch_server --model-path Qwen/Qwen3-8B --reasoning-parser deepseek-r1
+    python -m sglang.launch_server --model-path Qwen/Qwen3-32B --reasoning-parser qwen3
     ```
+- vLLM:
+    ```shell
+    vllm serve Qwen/Qwen3-32B --enable-reasoning --reasoning-parser deepseek_r1
+    ```
+
+For local use, applications such as llama.cpp, Ollama, LMStudio, and MLX-LM have also supported Qwen3.
+
+
 
 ## Switching Between Thinking and Non-Thinking Mode
 
@@ -116,7 +120,6 @@ In this mode, the model will generate think content wrapped in a `<think>...</th
 
 > [!NOTE]
 > For thinking mode, use `Temperature=0.6`, `TopP=0.95`, `TopK=20`, and `MinP=0` (the default setting in `generation_config.json`). **DO NOT use greedy decoding**, as it can lead to performance degradation and endless repetitions. For more detailed guidance, please refer to the [Best Practices](#best-practices) section.
-
 
 ### `enable_thinking=False`
 
