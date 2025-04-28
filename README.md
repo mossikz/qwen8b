@@ -1,6 +1,10 @@
 ---
+library_name: transformers
 license: apache-2.0
+license_link: https://huggingface.co/Qwen/Qwen3-8B/blob/main/LICENSE
+pipeline_tag: text-generation
 ---
+
 # Qwen3-8B
 
 ## Qwen3 Highlights
