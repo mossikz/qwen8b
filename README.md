@@ -1,3 +1,6 @@
+---
+license: apache-2.0
+---
 # Qwen3-8B
 
 ## Qwen3 Highlights
