@@ -341,11 +341,13 @@ To achieve optimal performance, we recommend the following settings:
 If you find our work helpful, feel free to give us a cite.
 
 ```
-@misc{qwen3,
-    title  = {Qwen3},
-    url    = {https://qwenlm.github.io/blog/qwen3/},
-    author = {Qwen Team},
-    month  = {April},
-    year   = {2025}
+@misc{qwen3technicalreport,
+      title={Qwen3 Technical Report}, 
+      author={Qwen Team},
+      year={2025},
+      eprint={2505.09388},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2505.09388}, 
 }
 ```
